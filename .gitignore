@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit secrets (never commit real passwords)
+.streamlit/secrets.toml
+
+# Local databases and logs
+*.db
+*.sqlite3
+*.log
+
+# Colab run files
+cloudflared
+tunnel.log
+streamlit.log
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
